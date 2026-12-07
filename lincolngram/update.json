@@ -2,5 +2,5 @@
     "versionCode":  7408,
     "versionName":  "13.4.5",
     "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.4.5.apk",
-    "changelog":  "LincolnGram 13.4.5\n- Исправлены логотипы Telegram\n- Починена тёмная тема\n- Улучшены анимации и отклик"
+    "changelog":  "LincolnGram 13.4.5\n- Убраны лишние переключатели (стили/звуки/анимации включены по умолчанию)\n- Исправлены логотипы и тёмная тема\n- Улучшен механизм обновлений"
 }
