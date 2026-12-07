@@ -1,6 +1,6 @@
 {
-    "versionCode":  7409,
-    "versionName":  "13.5.1",
-    "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.5.1.apk",
-    "changelog":  "LincolnGram 13.5.1\n- Убраны оставшиеся упоминания Telegram во всех языках\n- Сброс старого кэша темы при обновлении\n- Проверка обновлений при возврате в приложение\n- Что нового: показ изменений после обновления\n- Тактильный отклик при отправке и переключателях"
+    "versionCode":  7410,
+    "versionName":  "13.5.2",
+    "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.5.2.apk",
+    "changelog":  "LincolnGram 13.5.2\n- Создание своих тем отключено: только предустановленные (дневная/ночная)\n- Исправлены цвета вкладки LincolnGram в тёмной теме\n- Заголовок списка чатов: LincolnGram вместо Telegram"
 }
