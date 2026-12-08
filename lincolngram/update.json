@@ -1,6 +1,6 @@
 {
-    "versionCode":  7410,
-    "versionName":  "13.5.2",
-    "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.5.2.apk",
-    "changelog":  "LincolnGram 13.5.2\n- Создание своих тем отключено: только предустановленные (дневная/ночная)\n- Исправлены цвета вкладки LincolnGram в тёмной теме\n- Заголовок списка чатов: LincolnGram вместо Telegram"
+    "versionCode":  7411,
+    "versionName":  "13.5.3",
+    "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.5.3.apk",
+    "changelog":  "LincolnGram 13.5.3\n- Окончательно убрано создание своих тем (только предустановленные)\n- Метки в контактах: LincolnGram вместо Telegram\n- Пружинная анимация появления шторок (iOS-стиль)"
 }
