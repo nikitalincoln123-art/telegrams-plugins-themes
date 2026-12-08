@@ -1,6 +1,6 @@
 {
-    "versionCode":  7411,
-    "versionName":  "13.5.3",
-    "url":  "https://nikitalincoln123-art.github.io/telegrams-plugins-themes/lincolngram/lincolngram-13.5.3.apk",
-    "changelog":  "LincolnGram 13.5.3\n- Окончательно убрано создание своих тем (только предустановленные)\n- Метки в контактах: LincolnGram вместо Telegram\n- Пружинная анимация появления шторок (iOS-стиль)"
+    "versionCode":  7412,
+    "versionName":  "13.6.0",
+    "url":  "https://github.com/nikitalincoln123-art/telegrams-plugins-themes/releases/download/v13.6.0/lincolngram-13.6.0.apk",
+    "changelog":  "LincolnGram 13.6.0\n- Призрак: скрытие онлайна, прочтения и «печатает»\n- Anti-Delete: сохранение удалённых сообщений (свой экран «Удалённые»)\n- Скрытие спонсорской рекламы в каналах"
 }
