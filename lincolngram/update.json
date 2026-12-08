@@ -1,6 +1,6 @@
 {
-    "versionCode":  7412,
-    "versionName":  "13.6.0",
-    "url":  "https://github.com/nikitalincoln123-art/telegrams-plugins-themes/releases/download/v13.6.0/lincolngram-13.6.0.apk",
-    "changelog":  "LincolnGram 13.6.0\n- Призрак: скрытие онлайна, прочтения и «печатает»\n- Anti-Delete: сохранение удалённых сообщений (свой экран «Удалённые»)\n- Скрытие спонсорской рекламы в каналах"
+    "versionCode":  7413,
+    "versionName":  "13.6.1",
+    "url":  "https://github.com/nikitalincoln123-art/telegrams-plugins-themes/releases/download/v13.6.1/lincolngram-13.6.1.apk",
+    "changelog":  "LincolnGram 13.6.1\n- Исправлен пустой экран настроек LincolnGram\n- Исправлены английские строки (не отображались)\n- Исправлена тёмная тема (белые блоки)\n- Anti-Delete теперь сохраняет удалённые из любых диалогов"
 }
